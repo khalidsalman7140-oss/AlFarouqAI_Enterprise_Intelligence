@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlFarouqAI Enterprise Intelligence</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">F</div><div><b>AlFarouqAI</b><small>ENTERPRISE INTELLIGENCE</small></div></div>
+  <div class="workspace"><span class="live-dot"></span> مساحة العمل التجريبية</div>
+  <nav>
+    <a class="nav-item active" href="#overview"><span>▦</span> نظرة عامة</a>
+    <a class="nav-item" href="#analytics"><span>◫</span> التحليلات</a>
+    <a class="nav-item" href="#assistant"><span>✳</span> مساعد الأعمال</a>
+    <a class="nav-item" href="#insights"><span>⌁</span> الرؤى والتنبيهات</a>
+    <a class="nav-item" href="#data"><span>⇧</span> مصادر البيانات</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="profile"><div class="avatar">KS</div><div><b>Khaled Salman</b><small>مالك المشروع</small></div></div><small class="copyright">© 2026 Khaled Salman<br>جميع الحقوق محفوظة</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow">مركز القيادة التنفيذي</div><h1>نظرة عامة</h1><p>صورة واضحة لأداء أعمالك، من البيانات إلى القرار.</p></div>
+<div class="top-actions"><span class="demo-pill"><i></i> بيانات تجريبية</span><button class="icon-btn" id="refreshBtn" title="تحديث">↻</button><div class="top-avatar">KS</div></div></header>
+<section class="welcome"><div><span class="welcome-tag">BUSINESS INTELLIGENCE · NLP</span><h2>مرحبًا بك في مركز ذكاء الأعمال</h2><p>حلّل الأداء، اكتشف الفرص، واسأل بيانات شركتك بلغتك.</p></div><div class="welcome-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb-center">✦</div></div></section>
+<section class="kpi-grid" id="overview">
+  <article class="kpi"><div class="kpi-head"><span>إجمالي الإيرادات</span><span class="kpi-icon blue">↗</span></div><strong id="revenue">—</strong><small>حسب السجلات المحمّلة</small></article>
+  <article class="kpi"><div class="kpi-head"><span>إجمالي الأرباح</span><span class="kpi-icon green">◈</span></div><strong id="profit">—</strong><small>الإيرادات ناقص تكلفة البضاعة</small></article>
+  <article class="kpi"><div class="kpi-head"><span>هامش الربح</span><span class="kpi-icon purple">％</span></div><strong id="margin">—</strong><small>نسبة الربح إلى الإيرادات</small></article>
+  <article class="kpi"><div class="kpi-head"><span>الطلبات</span><span class="kpi-icon amber">▤</span></div><strong id="orders">—</strong><small>عدد الطلبات الفريدة</small></article>
+</section>
+<section class="content-grid" id="analytics">
+  <article class="panel chart-panel"><div class="panel-head"><div><h3>اتجاه الإيرادات</h3><p>الإيرادات الشهرية في البيانات المتاحة</p></div><span class="panel-chip">شهري</span></div><div id="trendChart" class="chart-area"></div></article>
+  <article class="panel"><div class="panel-head"><div><h3>توزيع الإيرادات حسب الفرع</h3><p>مقارنة أداء الفروع</p></div></div><div id="branchChart" class="bars"></div></article>
+</section>
+<section class="content-grid lower">
+  <article class="panel"><div class="panel-head"><div><h3>أفضل المنتجات</h3><p>مرتبة حسب الإيرادات</p></div><span class="subtle-link">Top products</span></div><div id="productsTable"></div></article>
+  <article class="panel" id="insights"><div class="panel-head"><div><h3>الرؤى والتنبيهات</h3><p>مؤشرات تستحق انتباهك</p></div><span class="alert-count" id="alertCount">0</span></div><div id="insightsList" class="insights-list"></div></article>
+</section>
+<section class="content-grid lower">
+  <article class="panel"><div class="panel-head"><div><h3>توقع الإيرادات</h3><p>تقدير مبسط مبني على متوسط آخر ثلاثة أشهر</p></div><span class="panel-chip">Baseline</span></div><div id="forecastList" class="forecast-list"></div><p class="note">التوقع استرشادي وليس ضمانًا للنتائج المستقبلية.</p></article>
+  <article class="panel"><div class="panel-head"><div><h3>تنبيهات المخزون</h3><p>أحدث كمية مسجلة لكل منتج</p></div></div><div id="inventoryList" class="inventory-list"></div></article>
+</section>
+<section class="panel assistant-panel" id="assistant"><div class="assistant-intro"><div class="assistant-icon">✳</div><div><span class="eyebrow">ALFAROUQAI NLP</span><h3>اسأل مساعد الأعمال</h3><p>اكتب سؤالك بالعربية، وسيحلله النظام باستخدام محرك قواعد لغوي مدمج.</p></div></div>
+<div class="question-box"><input id="questionInput" placeholder="مثال: ما أكثر المنتجات ربحًا؟" autocomplete="off"><button id="askBtn">تحليل السؤال <span>←</span></button></div>
+<div class="suggestions"><button class="suggestion">كم إجمالي المبيعات؟</button><button class="suggestion">ما أكثر المنتجات ربحًا؟</button><button class="suggestion">ما أداء الفروع؟</button><button class="suggestion">ما المنتجات منخفضة المخزون؟</button><button class="suggestion">توقع المبيعات القادمة</button></div>
+<div id="answerBox" class="answer-box hidden"></div></section>
+<section class="panel data-panel" id="data"><div class="panel-head"><div><h3>مصدر البيانات</h3><p>ارفع ملف CSV وفق قالب الأعمدة المحدد لاستبدال بيانات العرض.</p></div><span class="panel-chip">CSV</span></div>
+<div class="upload-row"><div class="upload-info"><b>تحميل بيانات شركتك</b><small>الأعمدة المطلوبة موضحة في دليل المشروع. تتم المعالجة محليًا داخل التطبيق.</small></div><label class="upload-btn">اختيار ملف CSV<input id="csvFile" type="file" accept=".csv,text/csv" hidden></label></div><div id="uploadStatus" class="upload-status"></div></section>
+<footer>AlFarouqAI Enterprise Intelligence <span>© 2026 Khaled Salman · جميع الحقوق محفوظة</span></footer>
+</main></div>
+<script src="/static/app.js"></script>
+</body></html>
